@@ -1,0 +1,8 @@
+[package]
+name = "sns_renderer"
+version = "0.1.0"
+edition = "2024"
+description = "Reusable deferred-rendering core for Bevy applications"
+
+[lib]
+path = "src/lib.rs"
