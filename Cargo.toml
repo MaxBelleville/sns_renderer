@@ -6,3 +6,11 @@ description = "Reusable deferred-rendering core for Bevy applications"
 
 [lib]
 path = "src/lib.rs"
+
+[dependencies]
+bevy = { version = "0.20.1", default-features = false, features = ["bevy_asset", "bevy_color", "bevy_core_pipeline", "bevy_log", "bevy_mesh","bevy_render"] }
+sns_asset_manager = { git = "https://github.com/MaxBelleville/sns_asset_manager.git", rev = "1ddba70f4a1f37c7c57889ebe49622cc41c55502", features = ["bevy"] }
+sns_helper = { path = "../../../sns_helpers", features = ["bevy_gpu"] }
+bevy_light = "0.20.1"
+ron = "0.12.3"
+serde = { version = "1", features = ["derive"] }
